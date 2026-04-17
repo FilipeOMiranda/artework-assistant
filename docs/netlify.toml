@@ -1,4 +1,6 @@
 [build]
   base = "docs/"
   publish = "docs/"
-  functions = "docs/netlify/functions"
+
+[functions]
+  directory = "docs/netlify/functions"
