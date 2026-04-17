@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artework Assistant</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo-mark">A</div>
+      <div class="header-text">
+        <h1>Artework Assistant</h1>
+        <span>Assistente inteligente da documentação</span>
+      </div>
+      <div class="badge">v0.5.0</div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL (chat + suggestions + input) -->
+    <div id="main-content">
+      <!-- CHAT WINDOW -->
+      <div id="chat-window">
+        <div id="welcome">
+          <span class="big-icon">⚡</span>
+          <h2>Olá! Sou o assistente do Artework</h2>
+          <p>
+            Faça qualquer dúvida sobre como usar o framework nos formulários BPM, ECM ou WCM do Fluig. Vou buscar a
+            resposta direto na documentação com exemplos de código.
+          </p>
+        </div>
+        <div class="anchor" id="anchor"></div>
+      </div>
+
+      <!-- SUGGESTIONS -->
+      <div id="suggestions">
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">Como inicializar no BPM?</button>
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">Como usar artezoom com AJAX?</button>
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">Como configurar tabela pai-filho?</button>
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">Como validar campos?</button>
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">Como formatar campo de moeda?</button>
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">Como usar artedate com calendário?</button>
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">Como funciona o modo VIEW?</button>
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">Quais plugins estão disponíveis?</button>
+      </div>
+
+      <!-- INPUT BAR -->
+      <div id="input-bar">
+        <textarea id="user-input" placeholder="Pergunte algo sobre o Artework..." rows="1"></textarea>
+        <button id="send-btn" onclick="sendMessage()" title="Enviar (Enter)">
+          <svg viewBox="0 0 24 24"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z" /></svg>
+        </button>
+      </div>
+    </div>
+    <!-- /#main-content -->
+
+    <script src="js/artework-kb.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
