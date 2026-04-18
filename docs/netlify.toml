@@ -1,6 +1,5 @@
 [build]
-  base = "docs/"
-  publish = "docs/"
+  publish = "."
 
 [functions]
-  directory = "docs/netlify/functions"
+  directory = "netlify/functions"
